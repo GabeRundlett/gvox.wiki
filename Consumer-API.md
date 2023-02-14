@@ -81,7 +81,7 @@ gvox_blit_region(
 
 This will dispatch a conversion of that region from the data provided by the input adapter, via the parse adapter into the format specified with the serialize adapter, out into the output adapter. In this example, it will parse the voxels from the coordinates `{0, 0, 0}` to `{7, 7, 7}` inclusive, and then print it to the console by piping the serialized "colored text" to the "stdout" output adapter.
 
-Below is the the full simple example, however, you may want to make your own adapters - in which case you should check out the Adapter API guide!
+Below is the the full simple example, however, you may want to make your own adapters - in which case you should check out the [Adapter API guide](https://github.com/GabeRundlett/gvox/wiki/Adapter-API)!
 ```cpp
 #include <gvox/gvox.h>
 
