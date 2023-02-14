@@ -102,7 +102,7 @@ int main(void) {
     GvoxAdapterContext *serialize_ctx = gvox_create_adapter_context(gvox_ctx, gvox_get_serialize_adapter(gvox_ctx, "colored_text"), &s_config);
 
     GvoxRegionRange region_range = {
-        .offset = {-4, -4, +0},
+        .offset = {-0, -0, +0},
         .extent = {+8, +8, +8},
     };
 
