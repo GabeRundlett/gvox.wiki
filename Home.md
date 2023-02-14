@@ -1,6 +1,6 @@
 Welcome to the gvox wiki!
 
-Gvox provides two APIs you may be concerned with, the [consumer API](https://github.com/GabeRundlett/gvox/wiki) and the [adapter API](https://github.com/GabeRundlett/gvox/wiki)
+Gvox provides two APIs you may be concerned with, the [consumer API](https://github.com/GabeRundlett/gvox/wiki/Consumer-API) and the [adapter API](https://github.com/GabeRundlett/gvox/wiki/Adapter-API)
 
 Gvox is a library designed to provide a parsing and serializing interface for various voxel formats. It provides some simple general types you will use in order to interface with both the consumer API and the adapter API, so getting familiar with them now is sensible.
 
