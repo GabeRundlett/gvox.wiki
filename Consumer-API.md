@@ -4,7 +4,7 @@ The main function that the consumer will be concerned with for now is just `gvox
 
 ## A Simple Example
 ### Main Function Setup with the Gvox Context
-But first, let's write a simple contrived example that the consumer might write. We'll start by including gvox and constructing the context (of course, remembering to destroy it afterward)
+First, let's write a simple contrived example that the consumer might write. We'll start by including gvox and constructing the context (of course, remembering to destroy it afterward)
 ```cpp
 #include <gvox/gvox.h>
 
