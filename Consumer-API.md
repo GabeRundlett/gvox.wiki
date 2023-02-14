@@ -70,8 +70,8 @@ Of course, we'll destroy them after we're done using them.
 Now, we do that one special function - `gvox_blit_region(...)` - by providing our contexts, as well as the desired range and channels to convert.
 ```cpp
 GvoxRegionRange region_range = {
-    .offset = {+0, +0, +0},
-    .extent = {+8, +8, +8},
+    .offset = {0, 0, 0},
+    .extent = {8, 8, 8},
 };
 
 gvox_blit_region(
@@ -114,8 +114,8 @@ int main(void) {
     GvoxAdapterContext *serialize_ctx = gvox_create_adapter_context(gvox_ctx, gvox_get_serialize_adapter(gvox_ctx, "colored_text"), &s_config);
 
     GvoxRegionRange region_range = {
-        .offset = {-0, -0, +0},
-        .extent = {+8, +8, +8},
+        .offset = {0, 0, 0},
+        .extent = {8, 8, 8},
     };
 
     gvox_blit_region(
