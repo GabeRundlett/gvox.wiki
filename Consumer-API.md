@@ -89,8 +89,13 @@ This will dispatch a conversion of that region from the data provided by the inp
 ### Summary
 
 Below is the the full simple example, however, you may want to make your own adapters - in which case you should check out the [Adapter API guide](https://github.com/GabeRundlett/gvox/wiki/Adapter-API)!
+
+Note: in C, we also need to `#include` the respective headers for the configuration structs necessary for the file input adapter, and the colored text serialize adapter.
 ```cpp
 #include <gvox/gvox.h>
+
+#include <gvox/adapters/input/file.h>
+#include <gvox/adapters/serialize/colored_text.h>
 
 int main(void) {
     GvoxContext *gvox_ctx = gvox_create_context();
