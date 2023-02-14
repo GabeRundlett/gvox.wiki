@@ -2,7 +2,7 @@ This is a feature for more advanced users, if you just want to know about how to
 
 # Getting Started
 
-There are currently 4 different types of adapters: [input](Creating-an-Input-Adapter), [output](Creating-an-Output-Adapter), [parse](Creating-a-Parse-Adapter), and [serialize](Creating-a-Serialize-Adapter)
+There are currently 4 different types of adapters: [input](#Creating-an-Input-Adapter), [output](#Creating-an-Output-Adapter), [parse](#Creating-a-Parse-Adapter), and [serialize](#Creating-a-Serialize-Adapter)
 
 The 2 simpler types of adapters are input and output adapters. They just handle where the data stream comes from and goes to.
 
