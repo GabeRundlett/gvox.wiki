@@ -32,8 +32,26 @@ typedef struct {
     char const *filepath;
 } GvoxFileOutputAdapterConfig;
 ```
+### Standard Out
+```cpp
+// This adapter has no config
+```
 
 ## Parse Adapter Configs
+
+### Gvox Palette
+```cpp
+// This adapter has no config
+```
+### Gvox Raw
+```cpp
+// This adapter has no config
+```
+### Magicavoxel
+```cpp
+// This adapter has no config
+```
+### Voxlap
 ```cpp
 typedef struct {
     // If the config is null, or the value is -1, the default will be used.
@@ -72,4 +90,12 @@ typedef struct {
     // Doesn't make sense to have a default for this, when the default channel is color data
     uint32_t non_color_max_value;
 } GvoxColoredTextSerializeAdapterConfig;
+```
+### Gvox Palette
+```cpp
+// This adapter has no config
+```
+### Gvox Raw
+```cpp
+// This adapter has no config
 ```
