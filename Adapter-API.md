@@ -7,6 +7,22 @@ There are currently 4 different types of adapters: [input](#Creating-an-Input-Ad
 Each adapter has 4 common functions - create, destroy, blit_begin, and blit_end.
 (NOTE: The function names are not of importance to the signature currently, since you manually register the functions. `${NAME} is the name of the adapter, ${TYPE} is the type of adapter)
 
+These functions must be provided in order for your format to communicate with the gvox library, and in turn, with any other format that also implements the necessary functions.
+
+The Parse and Serialize adapters deal directly with the voxel data - which may be packed/arranged in a proprietary manner, depending on the format. This is okay because gvox 1.x- supplies rules as to what the data for each channel must be. Each channel can provide 32 bits of information, but these bits are not necessarily meant to represent integers:
+
+```
+COLOR         8bpc RGB color, pow(linear_value, 1/2.2) ranging [0, 1]
+NORMAL        8bpc XYZ, linear_value ranging [-1, 1]
+MATERIAL_ID   u32
+ROUGHNESS     f32 linear_value [0, 1]
+METALNESS     f32 linear_value [0, 1]
+TRANSPARENCY  f32 linear_value [0, 1]
+IOR           f32 linear_value [1, _)
+EMISSIVITY    8bpc RGB color, pow(linear_value, 1/2.2) ranging [0, 1]
+HARDNESS      ...
+```
+
 ## Common Functions
 
 ### Create
