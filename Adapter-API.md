@@ -18,7 +18,7 @@ MATERIAL_ID   u32
 ROUGHNESS     f32 linear_value [0, 1]
 METALNESS     f32 linear_value [0, 1]
 TRANSPARENCY  f32 linear_value [0, 1]
-IOR           f32 linear_value [1, _)
+IOR           f32 linear_value (0, inf)
 EMISSIVITY    8bpc RGB color, pow(linear_value, 1/2.2) ranging [0, 1]
 HARDNESS      ...
 ```
